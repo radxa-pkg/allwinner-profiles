@@ -1,3 +1,11 @@
+allwinner-profiles (0.2.14) unstable; urgency=medium
+
+  [ Wang Yongsen ]
+  * fix(a733): wait for the DRM device before starting the display manager
+  * fix(a733): keep PWM enabled at zero duty for PWM fans
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Mon, 30 Nov 2026 03:57:47 +0000
+
 allwinner-profiles (0.2.13) unstable; urgency=medium
 
   [ Feng Zhang ]
