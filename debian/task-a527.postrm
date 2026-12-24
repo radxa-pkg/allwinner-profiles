@@ -1,0 +1,16 @@
+#!/bin/sh
+
+set -e
+
+#DEBHELPER#
+
+case $1 in
+remove | purge)
+	session=/usr/share/xsessions/plasmax11.desktop
+	if [ "$(dpkg-divert --listpackage "$session")" = task-a527 ]; then
+		dpkg-divert --package task-a527 --rename --remove "$session"
+	fi
+	;;
+esac
+
+exit 0

@@ -1,0 +1,15 @@
+#!/bin/sh
+
+set -e
+
+case $1 in
+configure)
+	# plasma-workspace ships both sessions, even on a Wayland-only image.
+	session=/usr/share/xsessions/plasmax11.desktop
+	dpkg-divert --package task-a527 --divert "$session.disabled" --rename --add "$session"
+	;;
+esac
+
+#DEBHELPER#
+
+exit 0

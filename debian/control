@@ -81,12 +81,13 @@ Architecture: all
 Priority: optional
 Depends: task-allwinner,
          task-a527-camera,
-         task-a527-xorg,
          task-a527-vpu,
          ${misc:Depends},
+Replaces: task-a527-xorg (<= 0.2.14)
 Description: Metapackage for common A527 vendor packages
  This package provides prebuilt packages from Allwinner that
  provides a more optimized user experience.
+ Install task-a527-xorg to enable the Plasma X11 session.
 
 Package: task-a733-camera
 Architecture: all
