@@ -67,9 +67,12 @@ Description: Metapackage for A527 VPU support
 Package: task-a527-xorg
 Architecture: all
 Priority: optional
-Depends: xserver-xorg-mesa-g57-1.21.1-2.deb,
+Depends: libgl1-mesa-dri,
          task-allwinner-xorg,
+         xserver-xorg-core,
+         xserver-xorg-input-libinput,
          ${misc:Depends},
+Conflicts: xserver-xorg-mesa-g57-1.21.1-2.deb,
 Description: Metapackage for A527 X.Org support
  This package provides Allwinner A527 X.Org support.
 

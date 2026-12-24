@@ -13,8 +13,12 @@ install | upgrade)
 /usr/lib/aarch64-linux-gnu/libxcvt.so.0.1.1
 /usr/lib/aarch64-linux-gnu/libxcvt.so
 "
+	# Restore only the diversions left by the old G57 package.
+	vendor=xserver-xorg-mesa-g57-1.21.1-2.deb
 	for i in $conflicts; do
-		dpkg-divert --package xserver-xorg-mesa-g57-1.21.1-2.deb --divert "$i.bak" --rename "$i"
+		if [ "$(dpkg-divert --listpackage "$i")" = "$vendor" ]; then
+			dpkg-divert --package "$vendor" --divert "$i.bak" --rename --remove "$i"
+		fi
 	done
 	;;
 esac
