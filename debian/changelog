@@ -1,3 +1,15 @@
+allwinner-profiles (0.2.15) unstable; urgency=medium
+
+  [ Wang Yongsen ]
+  * fix(a733): honor disabled KWin X11 compositing
+  * fix(a527): use XWayland for GTK applications
+  * fix(a527): use Debian Xorg for Plasma X11 sessions
+  * fix(a527): use EGL for KWin on X11
+  * perf(a527): enable AFBC by default for 4K video decoding
+  * fix(a527): make Plasma X11 support optional
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Mon, 28 Dec 2026 09:20:01 +0000
+
 allwinner-profiles (0.2.14) unstable; urgency=medium
 
   [ Wang Yongsen ]
